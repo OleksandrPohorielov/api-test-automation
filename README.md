@@ -72,7 +72,7 @@ api-test-automation/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/api-test-automation.git
+git clone https://github.com/OleksandrPohorielov/api-test-automation.git
 cd api-test-automation
 ```
 
